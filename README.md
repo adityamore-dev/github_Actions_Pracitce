@@ -8,7 +8,7 @@
 - Learn Git commands.
 - Understand branches and merging.
 - Learning GitHub Actions.
-
+- Learning Git For DevOps Engineering .
 ## Author
 
  Aditya More 
