@@ -9,6 +9,8 @@
 - Understand branches and merging.
 - Learning GitHub Actions.
 - Learning Git For DevOps Engineering .
+
+- Testing git pull from Github
 ## Author
 
  Aditya More 
