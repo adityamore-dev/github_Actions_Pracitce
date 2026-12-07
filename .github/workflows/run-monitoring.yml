@@ -1,0 +1,14 @@
+name: Run Monitoring Script
+
+on: [push]
+
+jobs:
+  run-python:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository code
+        uses: actions/checkout@v4
+
+      - name: Run monitoring.py
+        run: python3 monitoring.py
+
